@@ -14,6 +14,14 @@ I'm passionate about Data Science and love using Python to automate tasks, solve
       src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
     />
   </a>
+  
+  <a href="https://medium.com/@lvsxmk23">
+    <img 
+      alt="Medium" 
+      title="Conecte-se comigo no Medium" 
+      src="https://img.shields.io/badge/Medium-Visite-12100E?style=for-the-badge&logo=medium&logoColor=white"
+    />
+  </a>
 </p>
 
 ---
