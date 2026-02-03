@@ -15,11 +15,11 @@ I'm passionate about Data Science and love using Python to automate tasks, solve
     />
   </a>
   
-  <a href="https://medium.com/@lvsxmk23">
-    <img 
-      alt="Medium" 
-      title="Conecte-se comigo no Medium" 
-      src="https://img.shields.io/badge/Medium-Visite-12100E?style=for-the-badge&logo=medium&logoColor=white"
+  <a href="https://medium.com/@seuusuario">
+    <img
+      alt="Medium"
+      title="Follow me on Medium"
+      src="https://img.shields.io/badge/Medium-Read_My_Texts-FFDD00?style=for-the-badge&logo=medium&logoColor=black"
     />
   </a>
 </p>
