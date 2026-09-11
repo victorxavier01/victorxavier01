@@ -54,14 +54,6 @@ I'm passionate about Data Science and love using Python to automate tasks, solve
 />
 <img 
     align="left" 
-    alt="Kali Linux" 
-    title="Linux"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kalilinux/kalilinux-original.svg" 
-/>
-<img 
-    align="left" 
     alt="Pandas" 
     title="Pandas"
     width="30px" 
@@ -100,24 +92,8 @@ I'm passionate about Data Science and love using Python to automate tasks, solve
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg"
 />
-<img 
-    align="left" 
-    alt="TensorFlow" 
-    title="TensorFlow"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg"
-/>
 <br/>
 <br/>
-
-### Stats
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=victorxavier01&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
-
-  <img height="170em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=victorxavier01&theme=tokyonight&layout=compact&langs_count=5&hide_border=true"/>
-</p>
 
 
           
