@@ -54,3 +54,4 @@ Aqui você encontrará meus estudos de caso de Análise Exploratória de Dados (
 
 - [LinkedIn](https://www.linkedin.com/in/victor-xavier-89a339378/)
 - Lvsxmk23@gmail.com
+- [Landing Page](https://victor-xavier.web.app/)
