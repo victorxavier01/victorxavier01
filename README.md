@@ -50,12 +50,7 @@ Aqui você encontrará meus estudos de caso de Análise Exploratória de Dados (
 - [e-commerce-basico](https://github.com/victorxavier01/e-commerce-basico) — segmentação de clientes com RFM + K-Means e modelo preditivo
 - [credit-card-fraud](https://github.com/victorxavier01/credit-card-fraud) — detecção de fraude em 10.000 transações de cartão: 80% das fraudes concentradas entre 0h–3h
 
-## GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=victorxavier01&show_icons=true&hide_border=true&count_private=true)
-
 ## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/victor-xavier-89a339378/)
 - Lvsxmk23@gmail.com
-- (82) 9 9605-8122
